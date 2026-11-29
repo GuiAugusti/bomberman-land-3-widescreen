@@ -5,17 +5,6 @@ A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2.
 ![Bomberman's room on an ultrawide screen: the room fills the extra width and Bomberman keeps his shape](screenshots/room-ultrawide.jpg)
 *Ultrawide 3440x1440: Shiro's Room
 
-- The 3D world shows more at the sides instead of being stretched (Hor+).
-- The 2D (menus, HUD, BOMPAD, text windows, title screen, comics) keeps its original shape and
-  sits in the centre 4:3 area instead of being stretched.
-- Covers the whole game, including Bomberman Kart and Battle Mode (a separate program on the disc,
-  with its own patch file).
-
-Works with the original Japanese release and with the
-[English patch](https://github.com/GuiAugusti/bomberman-land-3-english) (same game code).
-
-Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
-
 ## Screen shapes
 
 Each patch file has one group per screen shape. Turn on the one that matches your screen; it
@@ -28,6 +17,18 @@ also sets PCSX2's aspect ratio to match, so play full screen.
 | Ultrawide 2560x1080 | 21:9 monitors at 2560x1080 |
 | Ultrawide 3440x1440 | 21:9 monitors at 3440x1440 |
 | Super ultrawide 32:9 | 5120x1440 and 3840x1080 monitors (experimental) |
+
+- The 3D world shows more at the sides instead of being stretched (Hor+).
+- The 2D (menus, HUD, BOMPAD, text windows, title screen, comics) keeps its original shape and
+  sits in the centre 4:3 area instead of being stretched.
+- Covers the whole game, including Bomberman Kart and Battle Mode (a separate program on the disc,
+  with its own patch file).
+
+Works with the original Japanese release and with the
+[English patch](https://github.com/GuiAugusti/bomberman-land-3-english) (same game code).
+
+Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
+
 
 PCSX2's **Enable Widescreen Patches** setting turns on the Widescreen 16:9 group by itself. To
 use another group, turn that setting off and tick the group instead: only one group should be on.
