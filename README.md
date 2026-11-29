@@ -3,7 +3,7 @@
 A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2.
 
 ![Bomberman's room on an ultrawide screen: the room fills the extra width and Bomberman keeps his shape](screenshots/room-ultrawide.jpg)
-*Ultrawide 3440x1440: Bomberman's room*
+*Ultrawide 3440x1440: Shiro's Room
 
 - The 3D world shows more at the sides instead of being stretched (Hor+).
 - The 2D (menus, HUD, BOMPAD, text windows, title screen, comics) keeps its original shape and
