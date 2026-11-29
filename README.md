@@ -57,9 +57,10 @@ use another group, turn that setting off and tick the group instead: only one gr
      Battle Mode; its groups have the same names, so the group you tick covers both.
 2. Right-click the game → **Properties** → **Patches**, and tick **one** group for your screen
    (for 16:9, turning on Enable Widescreen Patches does the same).
-3. Check that **Aspect Ratio** is on **Auto 4:3/3:2**, PCSX2's default (**Settings** →
-   **Graphics** → **Display**, and the same tab in the game's **Properties** if you changed it
-   there). PCSX2 only lets the patch set the shape in Auto mode:
+3. Check that **Aspect Ratio** is on **Auto 4:3/3:2**, PCSX2's default, in **Settings** →
+   **Graphics** → **Display** and also in the game's own **Properties** → **Graphics** →
+   **Display** (the game's setting wins over the global one). Restart the game after changing
+   it. PCSX2 only lets the patch set the shape when the game starts in Auto mode:
    - **4:3** or **10:7** squeezes the wide picture, and the game looks broken.
    - **16:9** works with the Widescreen 16:9 group only.
    - **Stretch** works when your screen has the same shape as the group you ticked.
