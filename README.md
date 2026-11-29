@@ -2,6 +2,9 @@
 
 A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2.
 
+![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
+*Ultrawide 3440x1440: Let's Flight*
+
 - The 3D world shows more at the sides instead of being stretched (Hor+).
 - The 2D (menus, HUD, BOMPAD, text windows, title screen, comics) keeps its original shape and
   sits in the centre 4:3 area instead of being stretched.
@@ -12,6 +15,17 @@ Works with the original Japanese release and with the
 [English patch](https://github.com/GuiAugusti/bomberman-land-3-english) (same game code).
 
 Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
+
+## Screenshots
+
+![Bomberman Kart on an ultrawide screen: the race HUD keeps its shape and the track fills the extra width](screenshots/kart-ultrawide.jpg)
+*Ultrawide 3440x1440: Bomberman Kart*
+
+![Classroom minigame in 16:9, with the English patch: the score keeps its shape and the classroom fills the screen](screenshots/classroom-16x9.jpg)
+*Widescreen 16:9: a classroom minigame (with the English patch)*
+
+![The park at night on an ultrawide screen, lit by strings of lights along the river](screenshots/park-night-ultrawide.jpg)
+*Ultrawide 3440x1440: the park at night*
 
 ## Screen shapes
 
@@ -64,6 +78,8 @@ text and icons can look uneven.
 - **32:9 is experimental.** The 2D fills only the middle 37.5% of the screen, and the far sides
   of the 3D view may show objects popping in or missing scenery, because the game never drew
   that far to the sides. The same can happen in a few places on 21:9.
+- Some minigames show where their world ends in the extra width, even at 16:9: the highway
+  driving minigame has black triangles in its top corners, where the game never drew anything.
 - Battle Mode has no L1 + SELECT switch.
 
 ## Reporting a problem
@@ -105,6 +121,7 @@ patch files. Another screen shape is one line in `SHAPES` in `tools/build_pnach.
 |---|---|
 | `SLPM-62643_A72FEACC.pnach` | patch file for the main game |
 | `SLPM-62643_0C7FC345.pnach` | patch file for Battle Mode (BATTLES.ELF) |
+| `screenshots/` | the pictures in this README |
 | `src/walker2d.s` | the main game's 2D fix (EE assembly) |
 | `src/minimap.s` | the Kart minimap |
 | `src/capture.s` | screen captures (BOMPAD background, thumbnails) |
