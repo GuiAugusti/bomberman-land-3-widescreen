@@ -20,9 +20,10 @@ also sets the picture to that shape, as long as PCSX2's **Aspect Ratio** is on *
 | Ultrawide 3440x1440 | 21:9 monitors at 3440x1440 |
 | Super ultrawide 32:9 | 5120x1440 and 3840x1080 monitors (experimental) |
 
-*REQUIRES CHANGING THE ASPECT RATIO OF THE GAME IN THE GRAPHICS SETTINGS!*
-
-*Use the correct ratio for your group: AUTO, 16:9, 16:10 OR STRECHED for ultrawide*
+> [!IMPORTANT]
+> Set **Aspect Ratio** to **Auto 4:3/3:2** in the game's own **Properties** → **Graphics** →
+> **Display**, then restart the game. Any other setting can squeeze the picture: see
+> [Install](#install-pcsx2-2x), step 3.
 
 - The 3D world shows more at the sides instead of being stretched (Hor+).
 - The 2D (menus, HUD, BOMPAD, text windows, title screen, comics) keeps its original shape and
