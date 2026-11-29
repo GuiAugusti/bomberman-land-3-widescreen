@@ -1,9 +1,10 @@
-# Bomberman Land 3 Widescreen Patch (16:9 up to UltraWide )
+# Bomberman Land 3 Widescreen Patch (16:9 up to UltraWide)
 
-A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2.
+A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2. Made for 16:9
+TVs and monitors, and also works on 16:10, 21:9 ultrawide and 32:9 screens.
 
-![Bomberman's room on an ultrawide screen: the room fills the extra width and Bomberman keeps his shape](screenshots/room-ultrawide.jpg)
-*Ultrawide 3440x1440: Shiro's Room
+![Shiro's room on an ultrawide screen: the room fills the extra width and Shiro keeps his shape](screenshots/room-ultrawide.jpg)
+*Ultrawide 3440x1440: Shiro's Room*
 
 ## Screen shapes
 
@@ -35,14 +36,14 @@ use another group, turn that setting off and tick the group instead: only one gr
 
 ## Screenshots
 
+![Classroom minigame in 16:9, with the English patch: the score keeps its shape and the classroom fills the screen](screenshots/classroom-16x9.jpg)
+*Widescreen 16:9: a classroom minigame (with the English patch)*
+
 ![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
 *Ultrawide 3440x1440: Let's Flight*
 
 ![Bomberman Kart on an ultrawide screen: the race HUD keeps its shape and the track fills the extra width](screenshots/kart-ultrawide.jpg)
 *Ultrawide 3440x1440: Bomberman Kart*
-
-![Classroom minigame in 16:9, with the English patch: the score keeps its shape and the classroom fills the screen](screenshots/classroom-16x9.jpg)
-*Widescreen 16:9: a classroom minigame (with the English patch)*
 
 ![The park at night on an ultrawide screen, lit by strings of lights along the river](screenshots/park-night-ultrawide.jpg)
 *Ultrawide 3440x1440: the park at night*
