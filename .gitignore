@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------------------
+# Game data is copyrighted (Hudson Soft / Konami). Never commit it.
+# The tools read your own copy of the game from the paths you give them.
+# ---------------------------------------------------------------------------
+game_files/
+*.bin
+*.BIN
+*.cue
+*.iso
+*.ISO
+*.img
+*.IMG
+*.DIG
+*.ELF
+*.elf
+SLPM_626.43
+# GS dumps, save states and screenshots taken while testing
+*.gs
+*.gs.zst
+*.gs.xz
+*.p2s
+snaps/
+# Python
+__pycache__/
+*.pyc
