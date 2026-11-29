@@ -20,7 +20,8 @@ also sets the picture to that shape, as long as PCSX2's **Aspect Ratio** is on *
 | Ultrawide 3440x1440 | 21:9 monitors at 3440x1440 |
 | Super ultrawide 32:9 | 5120x1440 and 3840x1080 monitors (experimental) |
 
-*REQUIRES CHANGING THE ASPECT RATIO OF THE GAME IN THE GRAPHICS SETTINGS*
+*REQUIRES CHANGING THE ASPECT RATIO OF THE GAME IN THE GRAPHICS SETTINGS!*
+
 *Use AUTO, 16:9, 16:10 OR STRECHED for ultrawide*
 
 - The 3D world shows more at the sides instead of being stretched (Hor+).
