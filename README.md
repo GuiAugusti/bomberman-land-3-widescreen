@@ -9,7 +9,8 @@ TVs and monitors, and also works on 16:10, 21:9 ultrawide and 32:9 screens.
 ## Screen shapes
 
 Each patch file has one group per screen shape. Turn on the one that matches your screen; it
-also sets PCSX2's aspect ratio to match, so play full screen.
+also sets the picture to that shape, as long as PCSX2's **Aspect Ratio** is on **Auto 4:3/3:2**
+(see [Install](#install-pcsx2-2x)). Play full screen.
 
 | Group | Screens |
 |---|---|
@@ -56,7 +57,16 @@ use another group, turn that setting off and tick the group instead: only one gr
      Battle Mode; its groups have the same names, so the group you tick covers both.
 2. Right-click the game → **Properties** → **Patches**, and tick **one** group for your screen
    (for 16:9, turning on Enable Widescreen Patches does the same).
-3. Start the game.
+3. Check that **Aspect Ratio** is on **Auto 4:3/3:2**, PCSX2's default (**Settings** →
+   **Graphics** → **Display**, and the same tab in the game's **Properties** if you changed it
+   there). PCSX2 only lets the patch set the shape in Auto mode:
+   - **4:3** or **10:7** squeezes the wide picture, and the game looks broken.
+   - **16:9** works with the Widescreen 16:9 group only.
+   - **Stretch** works when your screen has the same shape as the group you ticked.
+
+   The **F6** hotkey cycles through these settings. If the picture suddenly looks squeezed, press
+   F6 until it's back on Auto 4:3/3:2.
+4. Start the game.
 
 **Compare in game:** hold **L1** and press **SELECT** to turn the 2D fix off and on (the 3D stays
 wide either way). With it off you see the stretched 2D of the original.
