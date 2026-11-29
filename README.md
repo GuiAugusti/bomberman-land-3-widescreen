@@ -1,4 +1,4 @@
-# Bomberman Land 3 Widescreen Patch (16:9 up to UltraWide)
+# Bomberman Land 3 Widescreen Patch (16:9 up to Ultrawide)
 
 A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2. Made for 16:9
 TVs and monitors, and also works on 16:10, 21:9 ultrawide and 32:9 screens.
@@ -20,6 +20,9 @@ also sets the picture to that shape, as long as PCSX2's **Aspect Ratio** is on *
 | Ultrawide 3440x1440 | 21:9 monitors at 3440x1440 |
 | Super ultrawide 32:9 | 5120x1440 and 3840x1080 monitors (experimental) |
 
+*REQUIRES CHANGING THE ASPECT RATIO OF THE GAME IN THE GRAPHICS SETTINGS*
+*Use AUTO, 16:9, 16:10 OR STRECHED for ultrawide*
+
 - The 3D world shows more at the sides instead of being stretched (Hor+).
 - The 2D (menus, HUD, BOMPAD, text windows, title screen, comics) keeps its original shape and
   sits in the centre 4:3 area instead of being stretched.
@@ -32,22 +35,22 @@ Works with the original Japanese release and with the
 Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
 
 
-PCSX2's **Enable Widescreen Patches** setting turns on the Widescreen 16:9 group by itself. To
+PCSX2's **Enable Widescreen Patches** might turn the Widescreen 16:9 group by itself. To
 use another group, turn that setting off and tick the group instead: only one group should be on.
 
 ## Screenshots
 
 ![Classroom minigame in 16:9, with the English patch: the score keeps its shape and the classroom fills the screen](screenshots/classroom-16x9.jpg)
-*Widescreen 16:9: a classroom minigame (with the English patch)*
+*Widescreen 16:9: attractions
 
 ![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
-*Ultrawide 3440x1440: Let's Flight*
+*Ultrawide 3440x1440: Attractions*
 
 ![Bomberman Kart on an ultrawide screen: the race HUD keeps its shape and the track fills the extra width](screenshots/kart-ultrawide.jpg)
 *Ultrawide 3440x1440: Bomberman Kart*
 
 ![The park at night on an ultrawide screen, lit by strings of lights along the river](screenshots/park-night-ultrawide.jpg)
-*Ultrawide 3440x1440: the park at night*
+*Ultrawide 3440x1440: white zone at night*
 
 ## Install (PCSX2 2.x)
 
