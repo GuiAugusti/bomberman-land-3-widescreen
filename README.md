@@ -99,8 +99,7 @@ text and icons can look uneven.
 - **32:9 is experimental.** The 2D fills only the middle 37.5% of the screen, and the far sides
   of the 3D view may show objects popping in or missing scenery, because the game never drew
   that far to the sides. The same can happen in a few places on 21:9.
-- Some minigames show where their world ends in the extra width, even at 16:9: the highway
-  driving minigame has black triangles in its top corners, where the game never drew anything.
+- Some minigames show where their world ends in the extra width, even at 16:9.
 - Battle Mode has no L1 + SELECT switch.
 
 ## Reporting a problem
