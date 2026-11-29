@@ -2,8 +2,8 @@
 
 A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2.
 
-![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
-*Ultrawide 3440x1440: Let's Flight*
+![Bomberman's room on an ultrawide screen: the room fills the extra width and Bomberman keeps his shape](screenshots/room-ultrawide.jpg)
+*Ultrawide 3440x1440: Bomberman's room*
 
 - The 3D world shows more at the sides instead of being stretched (Hor+).
 - The 2D (menus, HUD, BOMPAD, text windows, title screen, comics) keeps its original shape and
@@ -17,6 +17,9 @@ Works with the original Japanese release and with the
 Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
 
 ## Screenshots
+
+![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
+*Ultrawide 3440x1440: Let's Flight*
 
 ![Bomberman Kart on an ultrawide screen: the race HUD keeps its shape and the track fills the extra width](screenshots/kart-ultrawide.jpg)
 *Ultrawide 3440x1440: Bomberman Kart*
