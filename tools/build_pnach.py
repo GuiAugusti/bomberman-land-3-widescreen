@@ -103,6 +103,7 @@ pm_store:
 '''
 
 VERSION = '1.0'
+REPO_URL = 'https://github.com/GuiAugusti/bomberman-land-3-widescreen'
 
 # screen shapes: name -> (width, height, patch group name). The 16:9 group is named exactly
 # "Widescreen 16:9": PCSX2's "Enable Widescreen Patches" setting turns on the group with that name.
@@ -268,7 +269,8 @@ def group_lines(name):
         '',
     ]
     for a, old, new, what in s['fixed']:
-        lines.append('// %s' % what)
+        if what.strip():
+            lines.append('// %s' % what.strip())
         lines.append('patch=1,EE,%08x,word,%08x' % (a, new))
     words = walker_words(name)
     lines.append('// 2D walker (src/walker2d.s), %d words at %08x, factor %g' % (len(words), CAVE, s['k']))
@@ -289,7 +291,8 @@ def battle_group_lines(name):
              % (name, VERSION),
              'gsaspectratio=%s' % s['aspect'], '']
     for a, old, new, what in s['battle_fixed']:
-        lines.append('// %s' % what)
+        if what.strip():
+            lines.append('// %s' % what.strip())
         lines.append('patch=1,EE,%08x,word,%08x' % (a, new))
     words = battle_words(name)
     lines.append('// Battle Mode 2D (src/battle2d.s), %d words at %08x, factor %g' % (len(words), BATTLE_CAVE, s['k']))
@@ -297,24 +300,34 @@ def battle_group_lines(name):
     return lines
 
 
+def join_lines(lines):
+    """the file text; PCSX2's patch repository rejects lines with leading or trailing whitespace"""
+    bad = [l for l in lines if l != l.strip()]
+    if bad:
+        raise ValueError('pnach line with extra whitespace: %r' % bad[0])
+    return '\n'.join(lines)
+
+
 def battle_pnach():
     lines = ['gametitle=Bomberman Land 3 (NTSC-J) (SLPM-62643) Battle Mode (BATTLES.ELF)',
              '// Bomberman Land 3 Widescreen v%s by GuiAugusti.' % VERSION,
+             '// ' + REPO_URL,
              '// PCSX2 loads this file when the game starts Battle Mode. The group names match the ones',
              '// in SLPM-62643_A72FEACC.pnach, so the group ticked for the game applies here too.', '']
     for name in SHAPES:
         lines += battle_group_lines(name) + ['']
-    return '\r\n'.join(lines)
+    return join_lines(lines)
 
 
 def pnach():
     lines = ['gametitle=Bomberman Land 3 (NTSC-J) (SLPM-62643)',
              '// Bomberman Land 3 Widescreen v%s by GuiAugusti.' % VERSION,
+             '// ' + REPO_URL,
              '// Tick one group only (Game Properties > Patches). PCSX2\'s "Enable Widescreen Patches" setting',
              '// turns on the "Widescreen 16:9" group by itself: turn that setting off to use another group.', '']
     for name in SHAPES:
         lines += group_lines(name) + ['']
-    return '\r\n'.join(lines)
+    return join_lines(lines)
 
 
 def main():

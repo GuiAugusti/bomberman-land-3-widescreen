@@ -1,5 +1,6 @@
 gametitle=Bomberman Land 3 (NTSC-J) (SLPM-62643)
 // Bomberman Land 3 Widescreen v1.0 by GuiAugusti.
+// https://github.com/GuiAugusti/bomberman-land-3-widescreen
 // Tick one group only (Game Properties > Patches). PCSX2's "Enable Widescreen Patches" setting
 // turns on the "Widescreen 16:9" group by itself: turn that setting off to use another group.
 
@@ -12,7 +13,7 @@ gsaspectratio=16:9
 patch=1,EE,001327d8,word,3c054455
 // sky: FUN_00132eb0 divides by 852, not the screen width (lui v0,0x4455)
 patch=1,EE,00132f44,word,3c024455
-//     mtc1 v0,f2 (was cvt.s.w f2,f0)
+// mtc1 v0,f2 (was cvt.s.w f2,f0)
 patch=1,EE,00132f50,word,44821000
 // flat VU1 layers: shared 1.0 -> 0.75 (lui v0,0x3F40)
 patch=1,EE,00131ae0,word,3c023f40
@@ -576,7 +577,7 @@ gsaspectratio=16:10
 patch=1,EE,001327d8,word,3c054440
 // sky: FUN_00132eb0 divides by 768, not the screen width (lui v0,0x4440)
 patch=1,EE,00132f44,word,3c024440
-//     mtc1 v0,f2 (was cvt.s.w f2,f0)
+// mtc1 v0,f2 (was cvt.s.w f2,f0)
 patch=1,EE,00132f50,word,44821000
 // flat VU1 layers: shared 1.0 -> 0.832031 (lui v0,0x3F55)
 patch=1,EE,00131ae0,word,3c023f55
@@ -1140,7 +1141,7 @@ gsaspectratio=64:27
 patch=1,EE,001327d8,word,3c05448e
 // sky: FUN_00132eb0 divides by 1136, not the screen width (lui v0,0x448E)
 patch=1,EE,00132f44,word,3c02448e
-//     mtc1 v0,f2 (was cvt.s.w f2,f0)
+// mtc1 v0,f2 (was cvt.s.w f2,f0)
 patch=1,EE,00132f50,word,44821000
 // flat VU1 layers: shared 1.0 -> 0.5625 (lui v0,0x3F10)
 patch=1,EE,00131ae0,word,3c023f10
@@ -1704,7 +1705,7 @@ gsaspectratio=43:18
 patch=1,EE,001327d8,word,3c05448f
 // sky: FUN_00132eb0 divides by 1144, not the screen width (lui v0,0x448F)
 patch=1,EE,00132f44,word,3c02448f
-//     mtc1 v0,f2 (was cvt.s.w f2,f0)
+// mtc1 v0,f2 (was cvt.s.w f2,f0)
 patch=1,EE,00132f50,word,44821000
 // flat VU1 layers: shared 1.0 -> 0.558594 (lui v0,0x3F0F)
 patch=1,EE,00131ae0,word,3c023f0f
@@ -2268,7 +2269,7 @@ gsaspectratio=32:9
 patch=1,EE,001327d8,word,3c0544d5
 // sky: FUN_00132eb0 divides by 1704, not the screen width (lui v0,0x44D5)
 patch=1,EE,00132f44,word,3c0244d5
-//     mtc1 v0,f2 (was cvt.s.w f2,f0)
+// mtc1 v0,f2 (was cvt.s.w f2,f0)
 patch=1,EE,00132f50,word,44821000
 // flat VU1 layers: shared 1.0 -> 0.375 (lui v0,0x3EC0)
 patch=1,EE,00131ae0,word,3c023ec0
