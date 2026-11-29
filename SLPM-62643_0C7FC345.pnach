@@ -1,5 +1,6 @@
 gametitle=Bomberman Land 3 (NTSC-J) (SLPM-62643) Battle Mode (BATTLES.ELF)
 // Bomberman Land 3 Widescreen v1.0 by GuiAugusti.
+// https://github.com/GuiAugusti/bomberman-land-3-widescreen
 // PCSX2 loads this file when the game starts Battle Mode. The group names match the ones
 // in SLPM-62643_A72FEACC.pnach, so the group ticked for the game applies here too.
 
@@ -10,19 +11,19 @@ gsaspectratio=16:9
 
 // 3D: view window x = 1.333333 / sx instead of 1 / sx (lui at,0x3FAA)
 patch=1,EE,001884ec,word,3c013faa
-//     ori at,at,0xAAAB
+// ori at,at,0xAAAB
 patch=1,EE,001884f0,word,3421aaab
-//     mtc1 at,f1 (moved down one word)
+// mtc1 at,f1 (moved down one word)
 patch=1,EE,001884f4,word,44810800
-//     lwc1 f0,4(s8) (in place of a nop)
+// lwc1 f0,4(s8) (in place of a nop)
 patch=1,EE,001884f8,word,c7c00004
 // 2D: fpIm2DRenderPrimitive jumps to src/battle2d.s
 patch=1,EE,0026bd30,word,080a9454
-//     nop
+// nop
 patch=1,EE,0026bd34,word,00000000
 // 2D: fpIm2DRenderLine jumps to src/battle2d.s
 patch=1,EE,0026bc78,word,080a9456
-//     nop
+// nop
 patch=1,EE,0026bc7c,word,00000000
 // 2D: raster blits (FUN_00260CE0, first x) call src/battle2d.s (was sll a0,s3,0x14)
 patch=1,EE,00260db4,word,0c0a9458
@@ -30,39 +31,22 @@ patch=1,EE,00260db4,word,0c0a9458
 patch=1,EE,00260e0c,word,0c0a945a
 // display: no TV flicker filter (sceGsPutDispEnv shows circuit 1 alone when both are on)
 patch=1,EE,0027cf5c,word,3c031200
-//     
 patch=1,EE,0027cf60,word,30820003
-//     
 patch=1,EE,0027cf64,word,38420003
-//     
 patch=1,EE,0027cf68,word,14400002
-//     
 patch=1,EE,0027cf6c,word,3482ff02
-//     
 patch=1,EE,0027cf70,word,38440002
-//     
 patch=1,EE,0027cf74,word,fc640000
-//     
 patch=1,EE,0027cf78,word,de020008
-//     
 patch=1,EE,0027cf7c,word,fc620020
-//     
 patch=1,EE,0027cf80,word,de020010
-//     
 patch=1,EE,0027cf84,word,fc620090
-//     
 patch=1,EE,0027cf88,word,de020018
-//     
 patch=1,EE,0027cf8c,word,fc6200a0
-//     
 patch=1,EE,0027cf90,word,de020020
-//     
 patch=1,EE,0027cf94,word,fc6200e0
-//     
 patch=1,EE,0027cf98,word,00000000
-//     
 patch=1,EE,0027cf9c,word,00000000
-//     
 patch=1,EE,0027cfa0,word,00000000
 // Battle Mode 2D (src/battle2d.s), 367 words at 002a5150, factor 0.75
 patch=1,EE,002a5150,word,10000007
@@ -440,19 +424,19 @@ gsaspectratio=16:10
 
 // 3D: view window x = 1.201878 / sx instead of 1 / sx (lui at,0x3F99)
 patch=1,EE,001884ec,word,3c013f99
-//     ori at,at,0xD723
+// ori at,at,0xD723
 patch=1,EE,001884f0,word,3421d723
-//     mtc1 at,f1 (moved down one word)
+// mtc1 at,f1 (moved down one word)
 patch=1,EE,001884f4,word,44810800
-//     lwc1 f0,4(s8) (in place of a nop)
+// lwc1 f0,4(s8) (in place of a nop)
 patch=1,EE,001884f8,word,c7c00004
 // 2D: fpIm2DRenderPrimitive jumps to src/battle2d.s
 patch=1,EE,0026bd30,word,080a9454
-//     nop
+// nop
 patch=1,EE,0026bd34,word,00000000
 // 2D: fpIm2DRenderLine jumps to src/battle2d.s
 patch=1,EE,0026bc78,word,080a9456
-//     nop
+// nop
 patch=1,EE,0026bc7c,word,00000000
 // 2D: raster blits (FUN_00260CE0, first x) call src/battle2d.s (was sll a0,s3,0x14)
 patch=1,EE,00260db4,word,0c0a9458
@@ -460,39 +444,22 @@ patch=1,EE,00260db4,word,0c0a9458
 patch=1,EE,00260e0c,word,0c0a945a
 // display: no TV flicker filter (sceGsPutDispEnv shows circuit 1 alone when both are on)
 patch=1,EE,0027cf5c,word,3c031200
-//     
 patch=1,EE,0027cf60,word,30820003
-//     
 patch=1,EE,0027cf64,word,38420003
-//     
 patch=1,EE,0027cf68,word,14400002
-//     
 patch=1,EE,0027cf6c,word,3482ff02
-//     
 patch=1,EE,0027cf70,word,38440002
-//     
 patch=1,EE,0027cf74,word,fc640000
-//     
 patch=1,EE,0027cf78,word,de020008
-//     
 patch=1,EE,0027cf7c,word,fc620020
-//     
 patch=1,EE,0027cf80,word,de020010
-//     
 patch=1,EE,0027cf84,word,fc620090
-//     
 patch=1,EE,0027cf88,word,de020018
-//     
 patch=1,EE,0027cf8c,word,fc6200a0
-//     
 patch=1,EE,0027cf90,word,de020020
-//     
 patch=1,EE,0027cf94,word,fc6200e0
-//     
 patch=1,EE,0027cf98,word,00000000
-//     
 patch=1,EE,0027cf9c,word,00000000
-//     
 patch=1,EE,0027cfa0,word,00000000
 // Battle Mode 2D (src/battle2d.s), 367 words at 002a5150, factor 0.832031
 patch=1,EE,002a5150,word,10000007
@@ -870,19 +837,19 @@ gsaspectratio=64:27
 
 // 3D: view window x = 1.777778 / sx instead of 1 / sx (lui at,0x3FE3)
 patch=1,EE,001884ec,word,3c013fe3
-//     ori at,at,0x8E39
+// ori at,at,0x8E39
 patch=1,EE,001884f0,word,34218e39
-//     mtc1 at,f1 (moved down one word)
+// mtc1 at,f1 (moved down one word)
 patch=1,EE,001884f4,word,44810800
-//     lwc1 f0,4(s8) (in place of a nop)
+// lwc1 f0,4(s8) (in place of a nop)
 patch=1,EE,001884f8,word,c7c00004
 // 2D: fpIm2DRenderPrimitive jumps to src/battle2d.s
 patch=1,EE,0026bd30,word,080a9454
-//     nop
+// nop
 patch=1,EE,0026bd34,word,00000000
 // 2D: fpIm2DRenderLine jumps to src/battle2d.s
 patch=1,EE,0026bc78,word,080a9456
-//     nop
+// nop
 patch=1,EE,0026bc7c,word,00000000
 // 2D: raster blits (FUN_00260CE0, first x) call src/battle2d.s (was sll a0,s3,0x14)
 patch=1,EE,00260db4,word,0c0a9458
@@ -890,39 +857,22 @@ patch=1,EE,00260db4,word,0c0a9458
 patch=1,EE,00260e0c,word,0c0a945a
 // display: no TV flicker filter (sceGsPutDispEnv shows circuit 1 alone when both are on)
 patch=1,EE,0027cf5c,word,3c031200
-//     
 patch=1,EE,0027cf60,word,30820003
-//     
 patch=1,EE,0027cf64,word,38420003
-//     
 patch=1,EE,0027cf68,word,14400002
-//     
 patch=1,EE,0027cf6c,word,3482ff02
-//     
 patch=1,EE,0027cf70,word,38440002
-//     
 patch=1,EE,0027cf74,word,fc640000
-//     
 patch=1,EE,0027cf78,word,de020008
-//     
 patch=1,EE,0027cf7c,word,fc620020
-//     
 patch=1,EE,0027cf80,word,de020010
-//     
 patch=1,EE,0027cf84,word,fc620090
-//     
 patch=1,EE,0027cf88,word,de020018
-//     
 patch=1,EE,0027cf8c,word,fc6200a0
-//     
 patch=1,EE,0027cf90,word,de020020
-//     
 patch=1,EE,0027cf94,word,fc6200e0
-//     
 patch=1,EE,0027cf98,word,00000000
-//     
 patch=1,EE,0027cf9c,word,00000000
-//     
 patch=1,EE,0027cfa0,word,00000000
 // Battle Mode 2D (src/battle2d.s), 367 words at 002a5150, factor 0.5625
 patch=1,EE,002a5150,word,10000007
@@ -1300,19 +1250,19 @@ gsaspectratio=43:18
 
 // 3D: view window x = 1.790210 / sx instead of 1 / sx (lui at,0x3FE5)
 patch=1,EE,001884ec,word,3c013fe5
-//     ori at,at,0x2598
+// ori at,at,0x2598
 patch=1,EE,001884f0,word,34212598
-//     mtc1 at,f1 (moved down one word)
+// mtc1 at,f1 (moved down one word)
 patch=1,EE,001884f4,word,44810800
-//     lwc1 f0,4(s8) (in place of a nop)
+// lwc1 f0,4(s8) (in place of a nop)
 patch=1,EE,001884f8,word,c7c00004
 // 2D: fpIm2DRenderPrimitive jumps to src/battle2d.s
 patch=1,EE,0026bd30,word,080a9454
-//     nop
+// nop
 patch=1,EE,0026bd34,word,00000000
 // 2D: fpIm2DRenderLine jumps to src/battle2d.s
 patch=1,EE,0026bc78,word,080a9456
-//     nop
+// nop
 patch=1,EE,0026bc7c,word,00000000
 // 2D: raster blits (FUN_00260CE0, first x) call src/battle2d.s (was sll a0,s3,0x14)
 patch=1,EE,00260db4,word,0c0a9458
@@ -1320,39 +1270,22 @@ patch=1,EE,00260db4,word,0c0a9458
 patch=1,EE,00260e0c,word,0c0a945a
 // display: no TV flicker filter (sceGsPutDispEnv shows circuit 1 alone when both are on)
 patch=1,EE,0027cf5c,word,3c031200
-//     
 patch=1,EE,0027cf60,word,30820003
-//     
 patch=1,EE,0027cf64,word,38420003
-//     
 patch=1,EE,0027cf68,word,14400002
-//     
 patch=1,EE,0027cf6c,word,3482ff02
-//     
 patch=1,EE,0027cf70,word,38440002
-//     
 patch=1,EE,0027cf74,word,fc640000
-//     
 patch=1,EE,0027cf78,word,de020008
-//     
 patch=1,EE,0027cf7c,word,fc620020
-//     
 patch=1,EE,0027cf80,word,de020010
-//     
 patch=1,EE,0027cf84,word,fc620090
-//     
 patch=1,EE,0027cf88,word,de020018
-//     
 patch=1,EE,0027cf8c,word,fc6200a0
-//     
 patch=1,EE,0027cf90,word,de020020
-//     
 patch=1,EE,0027cf94,word,fc6200e0
-//     
 patch=1,EE,0027cf98,word,00000000
-//     
 patch=1,EE,0027cf9c,word,00000000
-//     
 patch=1,EE,0027cfa0,word,00000000
 // Battle Mode 2D (src/battle2d.s), 367 words at 002a5150, factor 0.558594
 patch=1,EE,002a5150,word,10000007
@@ -1730,19 +1663,19 @@ gsaspectratio=32:9
 
 // 3D: view window x = 2.666667 / sx instead of 1 / sx (lui at,0x402A)
 patch=1,EE,001884ec,word,3c01402a
-//     ori at,at,0xAAAB
+// ori at,at,0xAAAB
 patch=1,EE,001884f0,word,3421aaab
-//     mtc1 at,f1 (moved down one word)
+// mtc1 at,f1 (moved down one word)
 patch=1,EE,001884f4,word,44810800
-//     lwc1 f0,4(s8) (in place of a nop)
+// lwc1 f0,4(s8) (in place of a nop)
 patch=1,EE,001884f8,word,c7c00004
 // 2D: fpIm2DRenderPrimitive jumps to src/battle2d.s
 patch=1,EE,0026bd30,word,080a9454
-//     nop
+// nop
 patch=1,EE,0026bd34,word,00000000
 // 2D: fpIm2DRenderLine jumps to src/battle2d.s
 patch=1,EE,0026bc78,word,080a9456
-//     nop
+// nop
 patch=1,EE,0026bc7c,word,00000000
 // 2D: raster blits (FUN_00260CE0, first x) call src/battle2d.s (was sll a0,s3,0x14)
 patch=1,EE,00260db4,word,0c0a9458
@@ -1750,39 +1683,22 @@ patch=1,EE,00260db4,word,0c0a9458
 patch=1,EE,00260e0c,word,0c0a945a
 // display: no TV flicker filter (sceGsPutDispEnv shows circuit 1 alone when both are on)
 patch=1,EE,0027cf5c,word,3c031200
-//     
 patch=1,EE,0027cf60,word,30820003
-//     
 patch=1,EE,0027cf64,word,38420003
-//     
 patch=1,EE,0027cf68,word,14400002
-//     
 patch=1,EE,0027cf6c,word,3482ff02
-//     
 patch=1,EE,0027cf70,word,38440002
-//     
 patch=1,EE,0027cf74,word,fc640000
-//     
 patch=1,EE,0027cf78,word,de020008
-//     
 patch=1,EE,0027cf7c,word,fc620020
-//     
 patch=1,EE,0027cf80,word,de020010
-//     
 patch=1,EE,0027cf84,word,fc620090
-//     
 patch=1,EE,0027cf88,word,de020018
-//     
 patch=1,EE,0027cf8c,word,fc6200a0
-//     
 patch=1,EE,0027cf90,word,de020020
-//     
 patch=1,EE,0027cf94,word,fc6200e0
-//     
 patch=1,EE,0027cf98,word,00000000
-//     
 patch=1,EE,0027cf9c,word,00000000
-//     
 patch=1,EE,0027cfa0,word,00000000
 // Battle Mode 2D (src/battle2d.s), 367 words at 002a5150, factor 0.375
 patch=1,EE,002a5150,word,10000007
