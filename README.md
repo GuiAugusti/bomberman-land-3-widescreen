@@ -36,13 +36,13 @@ Works with the original Japanese release and with the
 Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
 
 
-PCSX2's **Enable Widescreen Patches** might turn the Widescreen 16:9 group by itself. To
+PCSX2's **Enable Widescreen Patches** might turn on the Widescreen 16:9 group by itself. To
 use another group, turn that setting off and tick the group instead: only one group should be on.
 
 ## Screenshots
 
 ![Classroom minigame in 16:9, with the English patch: the score keeps its shape and the classroom fills the screen](screenshots/classroom-16x9.jpg)
-*Widescreen 16:9: attractions
+*Widescreen 16:9: attractions*
 
 ![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
 *Ultrawide 3440x1440: Attractions*
