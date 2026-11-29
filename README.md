@@ -16,20 +16,6 @@ Works with the original Japanese release and with the
 
 Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
 
-## Screenshots
-
-![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
-*Ultrawide 3440x1440: Let's Flight*
-
-![Bomberman Kart on an ultrawide screen: the race HUD keeps its shape and the track fills the extra width](screenshots/kart-ultrawide.jpg)
-*Ultrawide 3440x1440: Bomberman Kart*
-
-![Classroom minigame in 16:9, with the English patch: the score keeps its shape and the classroom fills the screen](screenshots/classroom-16x9.jpg)
-*Widescreen 16:9: a classroom minigame (with the English patch)*
-
-![The park at night on an ultrawide screen, lit by strings of lights along the river](screenshots/park-night-ultrawide.jpg)
-*Ultrawide 3440x1440: the park at night*
-
 ## Screen shapes
 
 Each patch file has one group per screen shape. Turn on the one that matches your screen; it
@@ -45,6 +31,20 @@ also sets PCSX2's aspect ratio to match, so play full screen.
 
 PCSX2's **Enable Widescreen Patches** setting turns on the Widescreen 16:9 group by itself. To
 use another group, turn that setting off and tick the group instead: only one group should be on.
+
+## Screenshots
+
+![Let's Flight minigame on an ultrawide screen: the score and the Push!! prompt keep their shape while the course fills the extra width](screenshots/flight-ultrawide.jpg)
+*Ultrawide 3440x1440: Let's Flight*
+
+![Bomberman Kart on an ultrawide screen: the race HUD keeps its shape and the track fills the extra width](screenshots/kart-ultrawide.jpg)
+*Ultrawide 3440x1440: Bomberman Kart*
+
+![Classroom minigame in 16:9, with the English patch: the score keeps its shape and the classroom fills the screen](screenshots/classroom-16x9.jpg)
+*Widescreen 16:9: a classroom minigame (with the English patch)*
+
+![The park at night on an ultrawide screen, lit by strings of lights along the river](screenshots/park-night-ultrawide.jpg)
+*Ultrawide 3440x1440: the park at night*
 
 ## Install (PCSX2 2.x)
 
