@@ -1,4 +1,4 @@
-# Bomberman Land 3 Widescreen
+# Bomberman Land 3 Widescreen Patch
 
 A widescreen patch for **Bomberman Land 3** (PS2, NTSC-J, SLPM-62643) for PCSX2.
 
