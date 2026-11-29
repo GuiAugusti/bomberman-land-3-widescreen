@@ -81,9 +81,9 @@ The game draws its 2D by writing screen positions directly, so a camera change a
 the 3D. The patch adds small pieces of code to the game (in unused space of the executable)
 that move every 2D coordinate towards the centre as the game hands its drawing to the graphics
 chip, and leaves alone what must stay full-screen (fades, screen copies, render-to-texture). Battle
-Mode is built on RenderWare and gets its own hooks in RenderWare's 2D drawing. The full research
-(how the game draws a frame, every address patched, what was tried and why) is in
-[`docs/WIDESCREEN_RESEARCH.md`](docs/WIDESCREEN_RESEARCH.md).
+Mode is built on RenderWare and gets its own hooks in RenderWare's 2D drawing. Every address the
+patch changes is listed at the top of [`tools/build_pnach.py`](tools/build_pnach.py), and the
+assembly in `src/` explains each step.
 
 ## Building from source
 
@@ -109,9 +109,9 @@ patch files. Another screen shape is one line in `SHAPES` in `tools/build_pnach.
 | `src/minimap.s` | the Kart minimap |
 | `src/capture.s` | screen captures (BOMPAD background, thumbnails) |
 | `src/battle2d.s` | Battle Mode's 2D fix (RenderWare Im2D and raster blits) |
-| `src/hud.s` | an experiment that moved the HUD to the screen edges; not used |
-| `tools/` | build, tests, and the analysis tools behind the research |
-| `docs/WIDESCREEN_RESEARCH.md` | how the game draws, the fixes, the test log |
+| `tools/build_pnach.py` | builds both patch files |
+| `tools/asm.py`, `tools/mips.py` | assembler and executable reader used by the build |
+| `tools/test_walker.py`, `tools/test_battle.py` | emulator tests (with `tools/gsdump.py`) |
 
 ## Legal
 
