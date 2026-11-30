@@ -34,7 +34,12 @@ also sets the picture to that shape, as long as PCSX2's **Aspect Ratio** is on *
 Works with the original Japanese release and with the
 [English patch](https://github.com/GuiAugusti/bomberman-land-3-english) (same game code).
 
-Version **1.0**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
+Version **1.1**. Feedback is welcome: see [Reporting a problem](#reporting-a-problem).
+
+1.1 fixes a hang at the Grand Opening ceremony, and in other big crowds. The game freezes with a white
+or still picture while the music keeps playing. The cause is a bug in the game's own list of characters
+to draw: the wider view sees enough characters to fill it, which 4:3 never does. 1.0 hangs there on
+every screen shape.
 
 
 PCSX2's **Enable Widescreen Patches** might turn on the Widescreen 16:9 group by itself. To
