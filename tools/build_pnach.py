@@ -22,6 +22,10 @@ What each group does (16:9 numbers; the others follow from the screen shape, see
     squeezes the window's screen matrix
   - screen captures (BOMPAD background, thumbnail): their jal FUN_00137e20 (0x188F38, 0x1756E8)
     goes through src/capture.s, which adds a full-screen SCISSOR_1 after the capture's FRAME_1
+  - crowds: a fix for the game's nearest-characters list (FUN_001665e0, 0x1666C8, src/npcpool.s).
+    When its 40-entry pool is full, the game takes an entry back without unlinking it and the list
+    turns into a loop: the game hangs. The 4:3 view practically never fills it; the wider view does
+    in crowds (the Grand Opening and the camera pan before it)
   - gsaspectratio = the screen shape as a ratio (16:9, 43:18 for 3440x1440): PCSX2 2.x reads it as
     numbers (W:H); a name like 'Stretch' is rejected ("unknown aspect ratio")
 
@@ -60,6 +64,16 @@ CAVE_ORIGINAL_CRC = 0x8B018B31
 # the park sky and the Kart backgrounds. It divides by the screen width it reads (640) where the
 # camera builder divides by the constant changed at 0x1327D8, so it gets the same number here.
 SKY_PROJ = 0x132F44                                  # mtc1 v0,f0 (screen width) .. cvt.s.w f2,f0
+
+# FUN_001665e0 hands out an entry of the nearest-characters pool (src/npcpool.s). When the pool is
+# full, its code at 0x1666C8-0x166727 takes back the farthest ordinary entry without unlinking it,
+# and the list becomes a loop (the game hangs). The 4:3 view never fills the pool in practice; the
+# wider view does in crowds (the Grand Opening). src/npcpool.s replaces those 24 words.
+NPC_TAKE = 0x1666C8
+NPC_TAKE_ORIGINAL = (0x12600017, 0x00000000, 0x8E630004, 0x8C63058C, 0x30640010, 0x14800002, 0x00000000,
+                     0x0260882D, 0x8E630000, 0x10600006, 0x00000000, 0x14800002, 0x00000000, 0x0260902D,
+                     0x1000FFF3, 0x0060982D, 0x12400002, 0x00000000, 0xAE400000, 0x12200004, 0xAF919D20,
+                     0xAE200000, 0x8F839D20, 0xAC600004)
 
 # Battle Mode (BATTLES.ELF)
 BATTLE_CAVE, BATTLE_CAVE_END = 0x2A5150, 0x2A5D20   # sceRemove .. (unreferenced): code, then saved values
@@ -102,7 +116,7 @@ pm_store:
         nop
 '''
 
-VERSION = '1.0'
+VERSION = '1.1'
 REPO_URL = 'https://github.com/GuiAugusti/bomberman-land-3-widescreen'
 
 # screen shapes: name -> (width, height, patch group name). The 16:9 group is named exactly
@@ -161,7 +175,17 @@ def shape(name):
                      'BOMPAD background capture: FUN_00188e10 calls src/capture.s (jal 0x10ED58)'),
                     (CAPTURE_HOOKS[1], jal(FRAME_SETTER), jal(CAPTURE),
                      'thumbnail capture: FUN_001755f0 calls src/capture.s (jal 0x10ED58)'),
-                ])
+                ] + npc_take_fixed())
+
+
+def npc_take_fixed():
+    """src/npcpool.s over the game's own code at NPC_TAKE: (address, original word, new word, what)"""
+    new = assemble(open(os.path.join(ROOT, 'src', 'npcpool.s')).read(), NPC_TAKE)
+    if len(new) != len(NPC_TAKE_ORIGINAL):
+        raise SystemExit('src/npcpool.s is %d words, it must replace exactly %d' % (len(new), len(NPC_TAKE_ORIGINAL)))
+    return [(NPC_TAKE + 4 * i, old, w, ('crowds: the nearest-characters list takes an entry back without '
+                                         'unlinking it, and the game hangs (src/npcpool.s)') if i == 0 else '    ')
+            for i, (old, w) in enumerate(zip(NPC_TAKE_ORIGINAL, new))]
 
 
 def battle_shape(name):
